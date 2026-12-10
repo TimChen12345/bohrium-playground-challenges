@@ -51,7 +51,7 @@ python3 scripts/check_delivery.py --text draft.md --input input.json
 python3 scripts/selftest.py
 ```
 
-在 Agent 里：加载本 Skill 后，按 `SKILL.md` 六步流程执行；`prepare` 的产物只是线索，定状态与写台账仍需逐条回材料确认。
+在 Agent 里：加载本 Skill 后，直接按 `SKILL.md` 读材料、写作和双向回读。命令是本地诊断工具；任务说明无需终端计数时，直接完成正文。
 
 ## 三、输入约定
 
